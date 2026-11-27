@@ -1,0 +1,77 @@
+⚠ [4206/4291] Built ShannonBounds.Defs (3.6s)
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Maps` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4207/4291] Ran ShannonBounds.Defs:irArts
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Maps` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4208/4291] Built Spec (1.4s)
+warning: Spec.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4209/4291] Ran Spec:irArts
+warning: Spec.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4210/4291] Built ShannonBounds.Lift (6.3s)
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4211/4291] Ran ShannonBounds.Lift:irArts
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4212/4291] Built ShannonBounds.Flatten (1.4s)
+⚠ [4214/4291] Built ShannonBounds.Layered (1.0s)
+warning: ShannonBounds/Layered.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4215/4291] Ran ShannonBounds.Layered:irArts
+warning: ShannonBounds/Layered.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4217/4291] Built CheckedTable (1.6s)
+⚠ [4219/4291] Built CheckedBase (1.5s)
+warning: CheckedBase.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4220/4291] Ran CheckedBase:irArts
+warning: CheckedBase.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4221/4291] Built Composition (1.3s)
+✔ [4223/4291] Built Data (16s)
+✔ [4225/4291] Built CodeTables.Part27 (1.5s)
+✔ [4226/4291] Built CodeTables.Part28 (2.2s)
+✔ [4229/4291] Built CodeTables.Part29 (2.5s)
+✔ [4230/4291] Built CodeTables.Part25 (2.1s)
+✔ [4231/4291] Built CodeTables.Part26 (2.6s)
+✔ [4233/4291] Built CodeTables.Part30 (3.5s)
+✔ [4234/4291] Built CodeTables.Part24 (1.7s)
+✔ [4235/4291] Built CodeTables.Part23 (1.7s)
+✔ [4236/4291] Built CodeTables.Part22 (1.6s)
+✔ [4237/4291] Built CodeTables.Part31 (7.5s)
+✔ [4238/4291] Built CodeTables.Part21 (1.5s)
+✔ [4239/4291] Built CodeTables.Part19 (1.7s)
+✔ [4240/4291] Built CodeTables.Part20 (2.4s)
+✔ [4241/4291] Built CodeTables.Part18 (1.6s)
+✔ [4242/4291] Built CodeTables.Part17 (2.2s)
+✔ [4243/4291] Built CodeTables.Part16 (1.9s)
+✔ [4244/4291] Built CodeTables.Part15 (1.7s)
+✔ [4245/4291] Built CodeTables.Part14 (2.5s)
+✔ [4246/4291] Built CodeTables.Part12 (2.1s)
+✔ [4247/4291] Built CodeTables.Part13 (2.5s)
+✔ [4248/4291] Built CodeTables.Part11 (1.9s)
+✔ [4249/4291] Built CodeTables.Part8 (1.0s)
+✔ [4250/4291] Built CodeTables.Part10 (2.7s)
+✔ [4251/4291] Built CodeTables.Part7 (2.2s)
+✔ [4252/4291] Built CodeTables.Part9 (2.5s)
+✔ [4253/4291] Built CodeTables.Part5 (2.1s)
+✔ [4254/4291] Built CodeTables.Part4 (1.9s)
+✔ [4257/4291] Built CodeTables.Part6 (2.6s)
+✔ [4281/4291] Built CodeTables.Part3 (2.4s)
+✔ [4283/4291] Built CodeTables.Part1 (1.4s)
+✔ [4285/4291] Built CodeTables.Part2 (1.9s)
+✔ [4287/4291] Built Schedule (8.9s)
+ℹ [4289/4291] Built Main (1.3s)
+info: Main.lean:67:0: 'OddCycle.Certificate.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:68:0: 'OddCycle.Certificate.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Main.lean:69:0: 'OddCycle.Certificate.comparison_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4291 jobs).

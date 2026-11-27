@@ -1,0 +1,44 @@
+name: Verify certificate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+      - name: Verify and regenerate the portable certificate
+        run: |
+          python3 -B verify.py certificates/c11.json
+          python3 -B audit_verify.py certificates/c11.json
+          bash scripts/regenerate.sh
+      - name: Install Lean v4.36.0 through elan
+        run: |
+          installer_dir=$(mktemp -d)
+          trap 'rm -rf -- "$installer_dir"' EXIT
+          archive="$installer_dir/elan.tar.gz"
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/leanprover/elan/releases/download/v4.4.0/elan-x86_64-unknown-linux-gnu.tar.gz \
+            --output "$archive"
+          echo "0e8250aa2be86c7af929ade68db617af9edc8b9ccf6eaf5ece228250d0d032e2  $archive" | sha256sum --check
+          tar -xzf "$archive" -C "$installer_dir" elan-init
+          "$installer_dir/elan-init" -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch the Mathlib cache
+        run: lake exe cache get
+      - name: Build Lean
+        run: lake build
+      - name: Replay all 20 project modules
+        run: bash scripts/check-lean-modules.sh

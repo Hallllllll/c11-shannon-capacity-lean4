@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its certificate, please cite this project."
+title: "A Kernel-Verified Lower Bound for the Shannon Capacity of C11"
+type: software
+authors:
+  - name: "C11 Shannon Capacity Lean 4 Project"
+version: "1.0.0"
+date-released: "2026-11-27"
+repository-code: https://github.com/Hallllllll/c11-shannon-capacity-lean4
+contact:
+  # Project maintainer (GitHub login).
+  - name: "Hallllllll"
+    website: https://github.com/Hallllllll
+license: Apache-2.0

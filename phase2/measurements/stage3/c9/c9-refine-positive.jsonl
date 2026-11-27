@@ -1,0 +1,3 @@
+{"child": "n17", "candidate_rectangles": 32, "contexts": 8, "packings": 36, "positive": 9, "best": "0"}
+{"child": "n37", "candidate_rectangles": 60, "contexts": 9, "packings": 46, "positive": 0, "best": "0"}
+{"child": "n48", "candidate_rectangles": 12, "contexts": 12, "packings": 44, "positive": 0, "best": "0"}

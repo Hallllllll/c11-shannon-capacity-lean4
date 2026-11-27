@@ -1,0 +1,59 @@
+name = "shannon_cycles"
+defaultTargets = ["Main"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C13Base"
+
+[[lean_lib]]
+name = "C13Fibres"
+
+[[lean_lib]]
+name = "C13Geometry"
+
+[[lean_lib]]
+name = "C13Graph"
+
+[[lean_lib]]
+name = "CheckedTable"
+
+[[lean_lib]]
+name = "CodeTables"
+globs = ["CodeTables.+"]
+
+[[lean_lib]]
+name = "Composition"
+
+[[lean_lib]]
+name = "Data"
+
+[[lean_lib]]
+name = "Labels"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "Physical"
+globs = ["Physical.+"]
+
+[[lean_lib]]
+name = "PhysicalBindings"
+
+[[lean_lib]]
+name = "PhysicalWitness"
+
+[[lean_lib]]
+name = "Schedule"
+
+[[lean_lib]]
+name = "ShannonBounds"
+globs = ["ShannonBounds.+"]
+
+[[lean_lib]]
+name = "Spec"
+

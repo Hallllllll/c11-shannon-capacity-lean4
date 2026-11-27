@@ -1,0 +1,276 @@
+{
+  "elapsed_seconds_local_process": 2.501252,
+  "exact_comparison": {
+    "baseline_N": "6561",
+    "baseline_dimension": 6,
+    "candidate_N": "6561",
+    "candidate_dimension": 6,
+    "same_dimension_exact_gain": "0",
+    "strictly_larger": false
+  },
+  "schema": "C9_STAGE3_DIRECT_PRODUCT_EVIDENCE_V1",
+  "scope": {
+    "coordinate_rounds": 1,
+    "coordinator_owned_component": "punctured-port 261D recursion",
+    "dfs_budget": 30000,
+    "materialized_check_cap": 16,
+    "max_inserts": 8,
+    "max_jobs": 110000,
+    "pool_cap": 96,
+    "upper_bound_claimed": false
+  },
+  "search": {
+    "candidate_words_with_3_or_4_blockers": 104976,
+    "factor_blocker_keys": 104976,
+    "jobs_considered": 104976,
+    "jobs_truncated": false,
+    "packing_cutoffs": 0,
+    "pool_truncations": 0,
+    "positive_proposals": 0,
+    "selected_gain": 0,
+    "selected_root": 6561,
+    "total_dfs_nodes": 183708
+  },
+  "seed_audit": {
+    "addition_closure_checks": 6561,
+    "base_universe_size": 729,
+    "coordinate_histograms": [
+      [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    ],
+    "equation": "x + 2*y + 4*z = 0 (mod 9)",
+    "pairwise_independence_checks": 3240,
+    "seed_size": 81
+  },
+  "source_sha256": "491af6cdddc717ace50e132974f0b5488922cf7b7dd9727ee713b30af8aa6e1a",
+  "tensor_blocker_classification": {
+    "factor_blocker_size_histogram": {
+      "1": 81,
+      "3": 486,
+      "4": 162
+    },
+    "factorization": "B_(u,v)(C x C) = B_u(C) x B_v(C)",
+    "histogram_exactly_matched": true,
+    "independent_reference_histogram": {
+      "3": 78732,
+      "4": 26244,
+      "9": 236196,
+      "12": 157464,
+      "16": 26244
+    },
+    "materialized_checks": [
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 3,
+        "candidate": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 3,
+        "candidate": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 4,
+        "candidate": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 4,
+        "candidate": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 9,
+        "candidate": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 9,
+        "candidate": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 12,
+        "candidate": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 12,
+        "candidate": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 16,
+        "candidate": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "all_six_coordinates_close": true,
+        "blocker_cardinality": 16,
+        "candidate": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ]
+      }
+    ],
+    "materialized_checks_use_all_six_coordinates": true,
+    "outside_blocker_cardinality_histogram": {
+      "3": 78732,
+      "4": 26244,
+      "9": 236196,
+      "12": 157464,
+      "16": 26244
+    },
+    "outside_tensor_words": 524880,
+    "tensor_baseline_size": 6561,
+    "tensor_universe_size": 531441
+  },
+  "validity": {
+    "all_six_coordinates_required_to_close": true,
+    "all_universe_pairs_classified_for_blocker_cardinality": true,
+    "exact_root_recomputed": true,
+    "materialized_blocker_sets_independently_compared": true,
+    "no_upper_bound": true,
+    "packed_insertions_pairwise_independent": true,
+    "selected_added_blockers_subset_of_removed_pairs": true,
+    "selected_replacement_materialized_and_checked": true
+  }
+}

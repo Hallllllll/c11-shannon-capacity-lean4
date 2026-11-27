@@ -1,0 +1,140 @@
+tool stage1_cpp_mwis_coordinate_ascent
+threads 4
+automorphisms 7
+internal_nodes 30
+initial_root 15582599747725938556497387007339123693403494682504054348610751383542277727755627434157080590458611172608390494998068584563458916101473230372692587835786446
+max_k 4
+job_node_budget_per_size 400
+node_round 1 n1 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3390 budget_hits 0
+node_round 1 n2 cells 98 eligible 898 jobs 96/198 evals 24 local_nodes 13962 budget_hits 18
+node_round 1 n3 cells 222 eligible 1655 jobs 96/273 evals 24 local_nodes 38815 budget_hits 9
+node_round 1 n4 cells 98 eligible 979 jobs 96/201 evals 24 local_nodes 10668 budget_hits 2
+node_round 1 n5 cells 127 eligible 865 jobs 96/200 evals 24 local_nodes 8913 budget_hits 0
+node_round 1 n6 cells 258 eligible 1140 jobs 96/218 evals 24 local_nodes 33890 budget_hits 8
+node_round 1 n7 cells 127 eligible 871 jobs 96/201 evals 24 local_nodes 8953 budget_hits 0
+node_round 1 n8 cells 98 eligible 972 jobs 96/193 evals 24 local_nodes 14518 budget_hits 20
+node_round 1 n9 cells 258 eligible 1204 jobs 96/222 evals 24 local_nodes 36027 budget_hits 8
+node_round 1 n10 cells 210 eligible 344 jobs 96/156 evals 24 local_nodes 2502 budget_hits 0
+node_round 1 n11 cells 98 eligible 999 jobs 96/200 evals 24 local_nodes 11144 budget_hits 2
+node_round 1 n12 cells 124 eligible 1032 jobs 96/202 evals 24 local_nodes 9103 budget_hits 0
+node_round 1 n13 cells 150 eligible 726 jobs 96/186 evals 24 local_nodes 7851 budget_hits 0
+node_round 1 n14 cells 160 eligible 690 jobs 96/183 evals 24 local_nodes 7165 budget_hits 0
+node_round 1 n15 cells 50 eligible 716 jobs 96/108 evals 24 local_nodes 5238 budget_hits 0
+node_round 1 n16 cells 98 eligible 963 jobs 96/194 evals 24 local_nodes 10764 budget_hits 1
+node_round 1 n17 cells 124 eligible 1021 jobs 96/204 evals 24 local_nodes 9157 budget_hits 0
+node_round 1 n18 cells 44 eligible 623 jobs 96/100 evals 24 local_nodes 4488 budget_hits 0
+node_round 1 n19 cells 47 eligible 601 jobs 96/102 evals 24 local_nodes 4865 budget_hits 0
+node_round 1 n20 cells 192 eligible 1279 jobs 96/226 evals 24 local_nodes 34292 budget_hits 8
+node_round 1 n21 cells 36 eligible 526 jobs 80/80 evals 24 local_nodes 3741 budget_hits 0
+node_round 1 n22 cells 43 eligible 584 jobs 91/91 evals 24 local_nodes 4270 budget_hits 0
+node_round 1 n23 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5120 budget_hits 0
+node_round 1 n24 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5131 budget_hits 0
+node_round 1 n25 cells 124 eligible 1080 jobs 96/203 evals 24 local_nodes 10042 budget_hits 0
+node_round 1 n26 cells 258 eligible 1136 jobs 96/218 evals 24 local_nodes 33982 budget_hits 4
+node_round 1 n27 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3318 budget_hits 0
+node_round 1 n28 cells 124 eligible 996 jobs 96/202 evals 24 local_nodes 9737 budget_hits 0
+node_round 1 n29 cells 150 eligible 728 jobs 96/182 evals 24 local_nodes 7927 budget_hits 0
+node_round 1 n30 cells 358 eligible 670 jobs 96/191 evals 24 local_nodes 4168 budget_hits 0
+accepted round 1 node n19 removed 2 added 2 exact_gain 847314707263282927650863939141934468989476196897919751067602956961825543398691636224789884471785950558319784218940992089468333258922496382595418745810 root 15583447062433201839425037871278265627872484158700952268361818986499239553299026125793305380343082958558948814782287525555548384434732152869075183254532256
+node_round 2 n1 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3390 budget_hits 0
+node_round 2 n2 cells 98 eligible 898 jobs 96/198 evals 24 local_nodes 13962 budget_hits 18
+node_round 2 n3 cells 222 eligible 1655 jobs 96/273 evals 24 local_nodes 38815 budget_hits 9
+node_round 2 n4 cells 98 eligible 979 jobs 96/201 evals 24 local_nodes 10668 budget_hits 2
+node_round 2 n5 cells 127 eligible 865 jobs 96/200 evals 24 local_nodes 8899 budget_hits 0
+node_round 2 n6 cells 258 eligible 1140 jobs 96/218 evals 24 local_nodes 33890 budget_hits 8
+node_round 2 n7 cells 127 eligible 871 jobs 96/201 evals 24 local_nodes 8956 budget_hits 0
+node_round 2 n8 cells 98 eligible 972 jobs 96/193 evals 24 local_nodes 14518 budget_hits 20
+node_round 2 n9 cells 258 eligible 1204 jobs 96/222 evals 24 local_nodes 36025 budget_hits 8
+node_round 2 n10 cells 210 eligible 344 jobs 96/156 evals 24 local_nodes 2502 budget_hits 0
+node_round 2 n11 cells 98 eligible 999 jobs 96/200 evals 24 local_nodes 11017 budget_hits 2
+node_round 2 n12 cells 124 eligible 1032 jobs 96/202 evals 24 local_nodes 9103 budget_hits 0
+node_round 2 n13 cells 150 eligible 726 jobs 96/186 evals 24 local_nodes 7842 budget_hits 0
+node_round 2 n14 cells 160 eligible 690 jobs 96/183 evals 24 local_nodes 7165 budget_hits 0
+node_round 2 n15 cells 50 eligible 716 jobs 96/108 evals 24 local_nodes 5219 budget_hits 0
+node_round 2 n16 cells 98 eligible 963 jobs 96/194 evals 24 local_nodes 10764 budget_hits 1
+node_round 2 n17 cells 124 eligible 1021 jobs 96/204 evals 24 local_nodes 9157 budget_hits 0
+node_round 2 n18 cells 44 eligible 623 jobs 96/100 evals 24 local_nodes 4488 budget_hits 0
+node_round 2 n19 cells 47 eligible 597 jobs 96/100 evals 24 local_nodes 4852 budget_hits 0
+node_round 2 n20 cells 192 eligible 1279 jobs 96/226 evals 24 local_nodes 34292 budget_hits 8
+node_round 2 n21 cells 36 eligible 526 jobs 80/80 evals 24 local_nodes 3741 budget_hits 0
+node_round 2 n22 cells 43 eligible 584 jobs 91/91 evals 24 local_nodes 4267 budget_hits 0
+node_round 2 n23 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5120 budget_hits 0
+node_round 2 n24 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5131 budget_hits 0
+node_round 2 n25 cells 124 eligible 1080 jobs 96/203 evals 24 local_nodes 10042 budget_hits 0
+node_round 2 n26 cells 258 eligible 1136 jobs 96/218 evals 24 local_nodes 33982 budget_hits 4
+node_round 2 n27 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3318 budget_hits 0
+node_round 2 n28 cells 124 eligible 996 jobs 96/202 evals 24 local_nodes 9737 budget_hits 0
+node_round 2 n29 cells 150 eligible 728 jobs 96/182 evals 24 local_nodes 7927 budget_hits 0
+node_round 2 n30 cells 358 eligible 670 jobs 96/191 evals 24 local_nodes 4168 budget_hits 0
+accepted round 2 node n18 removed 2 added 2 exact_gain 709170393521175431110236592452480226181166560091556930439400291223492936019115297709960674533363946956803597403278941870035719026899171782785912171252 root 15584156232826723014856148107870718108098665325261043825292258386790463046235045241091015341017616322505905618379690804497418420153759052040857969166703508
+node_round 3 n1 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3390 budget_hits 0
+node_round 3 n2 cells 98 eligible 898 jobs 96/198 evals 24 local_nodes 13962 budget_hits 18
+node_round 3 n3 cells 222 eligible 1655 jobs 96/273 evals 24 local_nodes 38812 budget_hits 9
+node_round 3 n4 cells 98 eligible 979 jobs 96/201 evals 24 local_nodes 10668 budget_hits 2
+node_round 3 n5 cells 127 eligible 865 jobs 96/200 evals 24 local_nodes 8899 budget_hits 0
+node_round 3 n6 cells 258 eligible 1140 jobs 96/218 evals 24 local_nodes 33890 budget_hits 8
+node_round 3 n7 cells 127 eligible 871 jobs 96/201 evals 24 local_nodes 8956 budget_hits 0
+node_round 3 n8 cells 98 eligible 972 jobs 96/193 evals 24 local_nodes 14518 budget_hits 20
+node_round 3 n9 cells 258 eligible 1204 jobs 96/222 evals 24 local_nodes 36022 budget_hits 8
+node_round 3 n10 cells 210 eligible 344 jobs 96/156 evals 24 local_nodes 2502 budget_hits 0
+node_round 3 n11 cells 98 eligible 999 jobs 96/200 evals 24 local_nodes 11017 budget_hits 2
+node_round 3 n12 cells 124 eligible 1032 jobs 96/202 evals 24 local_nodes 9103 budget_hits 0
+node_round 3 n13 cells 150 eligible 726 jobs 96/186 evals 24 local_nodes 7842 budget_hits 0
+node_round 3 n14 cells 160 eligible 690 jobs 96/183 evals 24 local_nodes 7165 budget_hits 0
+node_round 3 n15 cells 50 eligible 716 jobs 96/108 evals 24 local_nodes 5219 budget_hits 0
+node_round 3 n16 cells 98 eligible 963 jobs 96/194 evals 24 local_nodes 10764 budget_hits 1
+node_round 3 n17 cells 124 eligible 1021 jobs 96/204 evals 24 local_nodes 9158 budget_hits 0
+node_round 3 n18 cells 44 eligible 619 jobs 96/98 evals 24 local_nodes 4418 budget_hits 0
+node_round 3 n19 cells 47 eligible 597 jobs 96/100 evals 24 local_nodes 4836 budget_hits 0
+node_round 3 n20 cells 192 eligible 1279 jobs 96/226 evals 24 local_nodes 34292 budget_hits 8
+node_round 3 n21 cells 36 eligible 526 jobs 80/80 evals 24 local_nodes 3741 budget_hits 0
+node_round 3 n22 cells 43 eligible 584 jobs 91/91 evals 24 local_nodes 4267 budget_hits 0
+node_round 3 n23 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5120 budget_hits 0
+node_round 3 n24 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5131 budget_hits 0
+node_round 3 n25 cells 124 eligible 1080 jobs 96/203 evals 24 local_nodes 10042 budget_hits 0
+node_round 3 n26 cells 258 eligible 1136 jobs 96/218 evals 24 local_nodes 33982 budget_hits 4
+node_round 3 n27 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3318 budget_hits 0
+node_round 3 n28 cells 124 eligible 996 jobs 96/202 evals 24 local_nodes 9737 budget_hits 0
+node_round 3 n29 cells 150 eligible 728 jobs 96/182 evals 24 local_nodes 7927 budget_hits 0
+node_round 3 n30 cells 358 eligible 670 jobs 96/191 evals 24 local_nodes 4168 budget_hits 0
+accepted round 3 node n15 removed 2 added 2 exact_gain 673599992245280979776237237872949850846224934859004583322134305875849319354484866954670965082977989211389756954249843941726390757451916993007949124516 root 15584829832818968295835924345108591057949511550195902829875580521096338895554399725957970011982699300495117008136645054341360146544516503957850977115828024
+node_round 4 n1 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3390 budget_hits 0
+node_round 4 n2 cells 98 eligible 898 jobs 96/198 evals 24 local_nodes 13962 budget_hits 18
+node_round 4 n3 cells 222 eligible 1655 jobs 96/273 evals 24 local_nodes 38812 budget_hits 9
+node_round 4 n4 cells 98 eligible 979 jobs 96/201 evals 24 local_nodes 10668 budget_hits 2
+node_round 4 n5 cells 127 eligible 865 jobs 96/200 evals 24 local_nodes 8899 budget_hits 0
+node_round 4 n6 cells 258 eligible 1140 jobs 96/218 evals 24 local_nodes 33891 budget_hits 8
+node_round 4 n7 cells 127 eligible 871 jobs 96/201 evals 24 local_nodes 8958 budget_hits 0
+node_round 4 n8 cells 98 eligible 972 jobs 96/193 evals 24 local_nodes 14518 budget_hits 20
+node_round 4 n9 cells 258 eligible 1204 jobs 96/222 evals 24 local_nodes 36024 budget_hits 8
+node_round 4 n10 cells 210 eligible 344 jobs 96/156 evals 24 local_nodes 2502 budget_hits 0
+node_round 4 n11 cells 98 eligible 999 jobs 96/200 evals 24 local_nodes 11017 budget_hits 2
+node_round 4 n12 cells 124 eligible 1032 jobs 96/202 evals 24 local_nodes 9103 budget_hits 0
+node_round 4 n13 cells 150 eligible 726 jobs 96/186 evals 24 local_nodes 7842 budget_hits 0
+node_round 4 n14 cells 160 eligible 690 jobs 96/183 evals 24 local_nodes 7165 budget_hits 0
+node_round 4 n15 cells 50 eligible 712 jobs 96/106 evals 24 local_nodes 5218 budget_hits 0
+node_round 4 n16 cells 98 eligible 963 jobs 96/194 evals 24 local_nodes 10764 budget_hits 1
+node_round 4 n17 cells 124 eligible 1021 jobs 96/204 evals 24 local_nodes 9160 budget_hits 0
+node_round 4 n18 cells 44 eligible 619 jobs 96/98 evals 24 local_nodes 4406 budget_hits 0
+node_round 4 n19 cells 47 eligible 597 jobs 96/100 evals 24 local_nodes 4819 budget_hits 0
+node_round 4 n20 cells 192 eligible 1279 jobs 96/226 evals 24 local_nodes 34290 budget_hits 8
+node_round 4 n21 cells 36 eligible 526 jobs 80/80 evals 24 local_nodes 3741 budget_hits 0
+node_round 4 n22 cells 43 eligible 584 jobs 91/91 evals 24 local_nodes 4267 budget_hits 0
+node_round 4 n23 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5120 budget_hits 0
+node_round 4 n24 cells 50 eligible 716 jobs 96/109 evals 24 local_nodes 5131 budget_hits 0
+node_round 4 n25 cells 124 eligible 1080 jobs 96/203 evals 24 local_nodes 10048 budget_hits 0
+node_round 4 n26 cells 258 eligible 1136 jobs 96/218 evals 24 local_nodes 33983 budget_hits 4
+node_round 4 n27 cells 29 eligible 394 jobs 78/78 evals 24 local_nodes 3318 budget_hits 0
+node_round 4 n28 cells 124 eligible 996 jobs 96/202 evals 24 local_nodes 9737 budget_hits 0
+node_round 4 n29 cells 150 eligible 728 jobs 96/182 evals 24 local_nodes 7927 budget_hits 0
+node_round 4 n30 cells 358 eligible 670 jobs 96/191 evals 24 local_nodes 4169 budget_hits 0
+accepted round 4 node n14 removed 2 added 2 exact_gain 348298233980413761349551513597201966582002128078008498564984073094022145615211482173469772918265424875954574271658679024161169640290450814664293414142 root 15585178131052948709597273896622188259916093552323980838374145505169432917700014937440143481755617565919992962710916713020384307714156794408665641409242166
+covered_nodes 30/30
+edits 4
+strict_gain 1
+final_root 15585178131052948709597273896622188259916093552323980838374145505169432917700014937440143481755617565919992962710916713020384307714156794408665641409242166
+exact_gain 2578383327010153099886889283064566512598869819926489763394121627155189944387503283062891297006393311602467712848128456925391612683564035973053573455720
+candidate_certificate measured/cpp-release-4/candidate.json
+compact_edits measured/cpp-release-4/edits.json
+evidence measured/cpp-release-4/evidence.json
+elapsed_seconds 7.304

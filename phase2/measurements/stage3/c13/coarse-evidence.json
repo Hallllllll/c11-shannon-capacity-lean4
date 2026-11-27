@@ -1,0 +1,568 @@
+{
+  "schema": "c13-stage3-blocker-search-v1",
+  "inputs": {
+    "certificate_sha256": "e148f7a6648a2bfff915c0745042fa6b9b8367e0d081cded6cf0263a7b9fd18a",
+    "base_input_sha256": "2142e048f2807b129991097a526548cca3afc761d2a2cef48d43be6525b3b05a"
+  },
+  "scope": {
+    "cycle": 13,
+    "dimension": 522,
+    "base_dimension": 6,
+    "seed_schema": "C13_TYPED_58_R8_V1",
+    "search_tables": [
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "b2",
+      "b3",
+      "b4",
+      "b5",
+      "b6",
+      "b7",
+      "b8",
+      "b9",
+      "b10",
+      "b11",
+      "b12",
+      "b13",
+      "b14",
+      "b15",
+      "b16",
+      "b17",
+      "c12",
+      "x34",
+      "x36",
+      "terminal"
+    ],
+    "max_blockers": 2,
+    "max_insertions": 3,
+    "candidate_cap_per_label": 48,
+    "job_cap_per_node_round": 128,
+    "root_eval_cap_per_node_round": 32,
+    "dfs_budget_per_exact_cardinality": 1000,
+    "exhaustive_support_limit": 5000,
+    "upper_bound_claimed": false,
+    "baseline_attribution": "Emirhan Inan C13 d=522 certificate"
+  },
+  "base_audit": {
+    "family_weights": [
+      61516,
+      60502,
+      1014,
+      1014,
+      1014,
+      1014,
+      1014
+    ],
+    "nonempty_types": 9,
+    "offset_syndromes": 483,
+    "quotient_pair_checks": 147444
+  },
+  "coverage": [
+    {
+      "node": "a3",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 98,
+      "raw_candidates": 7192,
+      "capped_candidates": 480,
+      "eligible_candidates": 93,
+      "blocker_distribution": {
+        "1": 21,
+        "2": 72
+      },
+      "jobs": 35,
+      "local_nodes": 2662,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a4",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 37,
+      "raw_candidates": 953,
+      "capped_candidates": 528,
+      "eligible_candidates": 144,
+      "blocker_distribution": {
+        "1": 20,
+        "2": 124
+      },
+      "jobs": 61,
+      "local_nodes": 1997,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a5",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 129,
+      "blocker_distribution": {
+        "1": 20,
+        "2": 109
+      },
+      "jobs": 54,
+      "local_nodes": 1719,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a6",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 134,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 112
+      },
+      "jobs": 55,
+      "local_nodes": 1737,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a7",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 134,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 112
+      },
+      "jobs": 55,
+      "local_nodes": 1728,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a8",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 134,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 112
+      },
+      "jobs": 55,
+      "local_nodes": 1737,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "a9",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1748,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b2",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 29,
+      "raw_candidates": 781,
+      "capped_candidates": 480,
+      "eligible_candidates": 155,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 133
+      },
+      "jobs": 62,
+      "local_nodes": 2227,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b3",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 37,
+      "raw_candidates": 953,
+      "capped_candidates": 528,
+      "eligible_candidates": 143,
+      "blocker_distribution": {
+        "1": 20,
+        "2": 123
+      },
+      "jobs": 61,
+      "local_nodes": 2004,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b4",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 129,
+      "blocker_distribution": {
+        "1": 20,
+        "2": 109
+      },
+      "jobs": 56,
+      "local_nodes": 1757,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b5",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 128,
+      "blocker_distribution": {
+        "1": 20,
+        "2": 108
+      },
+      "jobs": 56,
+      "local_nodes": 1715,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b6",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1731,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b7",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1730,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b8",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1736,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b9",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1730,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b10",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1720,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b11",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1720,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b12",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1720,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b13",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1711,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b14",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 22,
+        "2": 110
+      },
+      "jobs": 57,
+      "local_nodes": 1712,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b15",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 141,
+      "blocker_distribution": {
+        "1": 27,
+        "2": 114
+      },
+      "jobs": 58,
+      "local_nodes": 1848,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b16",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 141,
+      "blocker_distribution": {
+        "1": 27,
+        "2": 114
+      },
+      "jobs": 58,
+      "local_nodes": 1848,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "b17",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 40,
+      "raw_candidates": 1049,
+      "capped_candidates": 528,
+      "eligible_candidates": 141,
+      "blocker_distribution": {
+        "1": 27,
+        "2": 114
+      },
+      "jobs": 58,
+      "local_nodes": 1847,
+      "budget_hits": 0,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "c12",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 240,
+      "raw_candidates": 10760,
+      "capped_candidates": 480,
+      "eligible_candidates": 132,
+      "blocker_distribution": {
+        "1": 35,
+        "2": 97
+      },
+      "jobs": 28,
+      "local_nodes": 10362,
+      "budget_hits": 2,
+      "proposals": 32,
+      "root_reevaluations": 32
+    },
+    {
+      "node": "x34",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 239,
+      "raw_candidates": 13071,
+      "capped_candidates": 528,
+      "eligible_candidates": 68,
+      "blocker_distribution": {
+        "1": 17,
+        "2": 51
+      },
+      "jobs": 24,
+      "local_nodes": 1451,
+      "budget_hits": 0,
+      "proposals": 29,
+      "root_reevaluations": 29
+    },
+    {
+      "node": "x36",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 239,
+      "raw_candidates": 13071,
+      "capped_candidates": 528,
+      "eligible_candidates": 68,
+      "blocker_distribution": {
+        "1": 18,
+        "2": 50
+      },
+      "jobs": 23,
+      "local_nodes": 1459,
+      "budget_hits": 0,
+      "proposals": 29,
+      "root_reevaluations": 29
+    },
+    {
+      "node": "terminal",
+      "covered": true,
+      "dimension": 0,
+      "selected_cells": 125,
+      "raw_candidates": 1206,
+      "capped_candidates": 48,
+      "eligible_candidates": 3,
+      "blocker_distribution": {
+        "1": 1,
+        "2": 2
+      },
+      "jobs": 3,
+      "local_nodes": 9,
+      "budget_hits": 0,
+      "proposals": 3,
+      "root_reevaluations": 3
+    }
+  ],
+  "edits": [],
+  "result": {
+    "baseline_N": "2296520760046177671269016219762581845035300301989793693950434078967856121219331644079823961654215868761567994845123235146387844131168723626738336411048745150267072127486335041217641086689531742900767281930283773656671394399395587955373737013991705820221965553928435109256249125264071030595813635132592862273008229715771522182506478718846045325751666889410917168900896498145167381703517151401483049658353402623180144640",
+    "final_N": "2296520760046177671269016219762581845035300301989793693950434078967856121219331644079823961654215868761567994845123235146387844131168723626738336411048745150267072127486335041217641086689531742900767281930283773656671394399395587955373737013991705820221965553928435109256249125264071030595813635132592862273008229715771522182506478718846045325751666889410917168900896498145167381703517151401483049658353402623180144640",
+    "exact_gain": "0",
+    "strictly_improves_seed": false,
+    "baseline_dimension": 522,
+    "candidate_dimension": 522,
+    "same_dimension_comparison": false
+  },
+  "candidate_validity": {
+    "table_separation_checked_after_every_edit": true,
+    "full_root_recomputed_after_every_accepted_edit": true,
+    "candidate_root_matches_claim": true
+  }
+}

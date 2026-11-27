@@ -1,5 +1,7 @@
 # A kernel-verified lower bound for the Shannon capacity of the 11-cycle
 
+The [Phase 2 results](phase2/README.md) give the stronger bounds $\Theta(C_{11})>5.295539743955258$ and $\Theta(C_{13})>6.302931318599290$. The $C_9$ construction ties the classical lower bound. The [Phase 2 proof report](phase2/PROOF.md) includes the exact cardinalities, Lean kernel replays, and reproduction commands. The original C11 v1.0.0 construction is documented below.
+
 An explicitly constructed independent set of size $M$ in the 213rd strong power of $C_{11}$ gives
 
 $$\Theta(C_{11})\ge M^{1/213}>5295526035422003/10^{15}.$$

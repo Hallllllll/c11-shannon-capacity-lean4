@@ -1,0 +1,44 @@
+⚠ [4202/4291] Replayed ShannonBounds.Defs
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Maps` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4203/4291] Ran ShannonBounds.Defs:irArts
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Maps` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Defs.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4208/4291] Replayed Spec
+warning: Spec.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4209/4291] Ran Spec:irArts
+warning: Spec.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4210/4291] Replayed ShannonBounds.Lift
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4211/4291] Ran ShannonBounds.Lift:irArts
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ShannonBounds/Lift.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4212/4291] Replayed ShannonBounds.Layered
+warning: ShannonBounds/Layered.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4213/4291] Ran ShannonBounds.Layered:irArts
+warning: ShannonBounds/Layered.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4218/4291] Replayed CheckedBase
+warning: CheckedBase.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4219/4291] Ran CheckedBase:irArts
+warning: CheckedBase.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4223/4291] Building Data (7.6s)
+trace: .> LEAN_PATH=/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/Cli/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/batteries/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/Qq/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/aesop/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/proofwidgets/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/importGraph/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/plausible/.lake/build/lib/lean:/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages/mathlib/.lake/build/lib/lean:/root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean /root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/Data.lean -o /root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/.lake/build/lib/lean/Data.olean -i /root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/.lake/build/lib/lean/Data.ilean -c /root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/.lake/build/ir/Data.c --setup /root/shannon_phase2/stage2/negative/scratch-gdnxy5tv/project/.lake/build/ir/Data.setup.json --json
+error: Data.lean:90:47: Tactic `decide` proved that the proposition
+  ∀ (i : A), inside (rows i) = true
+is false
+Some required targets logged failures:
+- Data
+error: build failed

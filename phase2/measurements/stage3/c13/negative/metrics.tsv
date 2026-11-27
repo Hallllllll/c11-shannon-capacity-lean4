@@ -1,0 +1,4 @@
+Operation	Wall seconds	User seconds	System seconds	Peak RSS KiB	Exit
+01-adjacent	108.26	221.29	9.05	7873032	1
+02-m-plus-one	178.95	361.63	15.89	9075204	1
+03-restored	26.38	53.75	3.99	3018044	0

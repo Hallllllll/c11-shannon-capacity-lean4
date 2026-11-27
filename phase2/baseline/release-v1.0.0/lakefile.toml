@@ -1,0 +1,36 @@
+name = "shannon_cycles"
+defaultTargets = ["Main", "ShannonBounds"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "ShannonBounds"
+globs = ["ShannonBounds.+"]
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_lib]]
+name = "CheckedBase"
+
+[[lean_lib]]
+name = "Data"
+
+[[lean_lib]]
+name = "CheckedTable"
+
+[[lean_lib]]
+name = "Composition"
+
+[[lean_lib]]
+name = "CodeTables"
+globs = ["CodeTables.+"]
+
+[[lean_lib]]
+name = "Schedule"
+
+[[lean_lib]]
+name = "Main"

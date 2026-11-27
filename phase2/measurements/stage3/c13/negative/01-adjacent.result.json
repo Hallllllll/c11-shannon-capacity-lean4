@@ -1,0 +1,27 @@
+{
+  "command": [
+    "unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "--",
+    "bash",
+    "-ceu",
+    "mount --bind \"$1\" \"$1\"; mount -o remount,bind,ro \"$1\"; shift; exec \"$@\"",
+    "--",
+    "/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages",
+    "/usr/bin/time",
+    "-v",
+    "-o",
+    "/root/shannon_phase2/c13-checked/negative/01-adjacent.time",
+    "--",
+    "taskset",
+    "-c",
+    "0-15",
+    "lake",
+    "build"
+  ],
+  "exit": 1,
+  "seconds": 108.274,
+  "timing_file": "01-adjacent.time"
+}

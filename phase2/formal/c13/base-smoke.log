@@ -1,0 +1,18 @@
+'OddCycle.C13Base.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.C13Base.mem_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.Base0.baseBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.Base1.baseBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.Base0.block_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.Base1.block_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY C13Geometry
+replaying C13Geometry
+REPLAY C13Fibres
+replaying C13Fibres
+REPLAY C13Graph
+replaying C13Graph
+REPLAY C13Base
+replaying C13Base
+REPLAY Data
+replaying Data
+REPLAY PhysicalBindings
+replaying PhysicalBindings

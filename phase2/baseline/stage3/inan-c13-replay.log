@@ -1,0 +1,85 @@
+Pinned Inan C13 finite replay, commit a710d89afaf32cf1dd85c3b0c7cff556f1f49afb.
+Recorded verifier output and timings follow. Environment setup output was omitted.
+
+NumPy 1.26.4
+[ok] 10 substitution tables admissible, 3 terminal codes pairwise separated
+[ok] BPZ C13 port system: |I| = |X| = 62530, 1014 private pairs, independent transversals, disjoint footprints
+[ok] seven families pairwise separated as required, sizes (61516, 60502, 1014, 1014, 1014, 1014, 1014)
+[ok] controls: BPZ CertC13 M and Long CertC13b M reproduced exactly (E = 87, dimension 522)
+     node n5: 3874106635279022017929435887467008819864 auxiliary words moved to N
+     node n12: 88255874159317901419857743257567063382211892569009146618880 auxiliary words moved to N
+     node n16: 1025122163824071021382924433773970019133252586991720960 auxiliary words moved to N
+     node n20: 386141110257315858210829143288 auxiliary words moved to N
+     node n34: 5984014500881095504305555325092586647208044343102134063096391517278246086038520 auxiliary words moved to N
+     node n36: 1025680126545678212663203402012967513553441609159813120 auxiliary words moved to N
+     terminal child n17: 12662663170630180772362201989270810969022137411557016570975249830378297850275252974260687789362032171750870833564071567228177813999614671187689999744120913920 auxiliary words moved to N
+     terminal child n37: 58990590893166735446453413797189885110473054671104823232594827988470885453354834527276651505209943892602118804303893124332697210428853117359064149633500597397901086720 auxiliary words moved to N
+     terminal child n48: 5984012357709602130842401726426338271547563538150616045809831205344242572113016 auxiliary words moved to N
+[ok] new construction: same schedule and terminal code K3a, dimension 6 * 87 = 522
+    Long (CertC13b) : M^(1/522) >= 6.302927071589786
+    new             : M^(1/522) >= 6.302930359067765
+OK  Theta(C13) >= 6.302930359067765  (M has 418 digits, matches certificate.txt; previous best 6.302927071589786)   [1s]
+	Command being timed: "timeout 250 python3 -B c13/verify.py"
+	User time (seconds): 1.27
+	System time (seconds): 0.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 523052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 54936
+	Voluntary context switches: 6
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 552
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+tables {'S2a': 20, 'S2b': 17, 'S3a': 58, 'S3b': 45, 'S3c': 48, 'S3d': 46, 'S3e': 53, 'S3f': 47, 'S3g': 47, 'S3h': 45} codes {'K3a': 19, 'K4a': 49, 'K4b': 57}
+|I|,|X|,|P0|,|P1| 62530 62530 1014 1014
+orientation 0 realisation OK, sizes (61516, 60502, 1014, 1014, 1014, 1014, 1014)
+orientation 1 realisation OK, sizes (61516, 60502, 1014, 1014, 1014, 1014, 1014)
+BPZ CertC13 nodes 26 E 87 87 M reproduced: True rate 6.302926729310108
+Long CertC13b nodes 49 E 87 87 M reproduced: True rate 6.302927071589786
+   moved at n5 3874106635279022017929435887467008819864
+   moved at n12 88255874159317901419857743257567063382211892569009146618880
+   moved at n16 1025122163824071021382924433773970019133252586991720960
+   moved at terminal n17 12662663170630180772362201989270810969022137411557016570975249830378297850275252974260687789362032171750870833564071567228177813999614671187689999744120913920
+   moved at n20 386141110257315858210829143288
+   moved at n34 5984014500881095504305555325092586647208044343102134063096391517278246086038520
+   moved at n36 1025680126545678212663203402012967513553441609159813120
+   moved at terminal n37 58990590893166735446453413797189885110473054671104823232594827988470885453354834527276651505209943892602118804303893124332697210428853117359064149633500597397901086720
+   moved at terminal n48 5984012357709602130842401726426338271547563538150616045809831205344242572113016
+orientation 0: terminal-only 6.302928434065395; claimed node set 6.302930359067765; equals claimed M: True; > Long: True
+orientation 1: terminal-only 6.302928423744019; claimed node set 6.302930341079205; equals claimed M: False; > Long: True
+claimed file rate 6.302930359067765 digits 418
+	Command being timed: "timeout 250 python3 -B independent_check/check_c13.py"
+	User time (seconds): 2.43
+	System time (seconds): 0.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 614288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 114819
+	Voluntary context switches: 3
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

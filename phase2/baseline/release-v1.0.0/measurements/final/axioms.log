@@ -1,0 +1,9 @@
+'OddCycle.Certificate.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Certificate.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem OddCycle.Certificate.record_bound : ↑OddCycle.Certificate.incumbent ^ (1 / 213) < OddCycle.Certificate.lower ∧
+  OddCycle.Certificate.lower ≤ OddCycle.theta 11 :=
+have h :=
+  OddCycle.Certificate.interpolate✝ (of_decide_eq_true (id (Eq.refl true))) (of_decide_eq_true (id (Eq.refl true)))
+    OddCycle.Certificate.integer_comparison.left (LT.lt.le OddCycle.Certificate.integer_comparison.right);
+⟨h.left, LE.le.trans h.right OddCycle.Certificate.root_bound⟩

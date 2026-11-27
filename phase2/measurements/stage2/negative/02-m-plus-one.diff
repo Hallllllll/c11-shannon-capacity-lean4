@@ -1,0 +1,11 @@
+--- a/Schedule.lean
++++ b/Schedule.lean
+@@ -344,7 +344,7 @@
+ private def W30 : Fin 4 → A → ℕ := (Fin.cases w9 (Fin.cases w14 (Fin.cases w18 (fun _ => w29))))
+ private def ch30 : (j : Fin 4) → Block 11 sep (e30 j) (W30 j) :=
+   (Fin.cases b9 (Fin.cases b14 (Fin.cases b18 (fun _ => b29))))
+-def M : ℕ := 15591194246977457486822150367534232276123952047749162389551550971606709971094077052406055780121893311214858780147418242315382686838337835603453486452667408
++def M : ℕ := 15591194246977457486822150367534232276123952047749162389551550971606709971094077052406055780121893311214858780147418242315382686838337835603453486452667409
+ private theorem countFinal : rowWeight t30 W30 = M := by decide
+ theorem independence : M ≤ alpha 11 213 :=
+   Block.finish e30 W30 ch30 t30 ok_t30 M countFinal

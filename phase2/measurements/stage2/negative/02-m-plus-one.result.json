@@ -1,0 +1,24 @@
+{
+  "command": [
+    "unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "--",
+    "bash",
+    "-ceu",
+    "mount --bind \"$1\" \"$1\"; mount -o remount,bind,ro \"$1\"; shift; exec \"$@\"",
+    "--",
+    "/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages",
+    "/usr/bin/time",
+    "-v",
+    "-o",
+    "/root/shannon_phase2/stage2/negative/02-m-plus-one.time",
+    "--",
+    "lake",
+    "build"
+  ],
+  "exit": 1,
+  "seconds": 26.175,
+  "timing_file": "02-m-plus-one.time"
+}

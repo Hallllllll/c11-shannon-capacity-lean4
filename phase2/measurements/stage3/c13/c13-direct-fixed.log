@@ -1,0 +1,3 @@
+exit=1
+candidate=measured/c13-direct-fixed/c13-candidate.json
+evidence=measured/c13-direct-fixed/c13-evidence.json

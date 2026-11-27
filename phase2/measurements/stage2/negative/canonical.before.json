@@ -1,0 +1,1739 @@
+{
+  "sources": {
+    "CheckedBase.lean": "65e2ef4e3f43830a103fee163728d987333b8472ea51eea0d0e12b97250cc0d8",
+    "CheckedTable.lean": "1b64b8ffad3ff3bf9b164691cf08c06bb7ec034bf0e559d23a1af8e502fa9eb0",
+    "CodeTables/Part1.lean": "fa1452e6e6dfcd90d1850d603894c06957a52b27e89f673681387d9911734f5b",
+    "CodeTables/Part10.lean": "da960eaa91b7264f336f97a3a526b94761e1c3378ebbbe6b682d5c72b6b85f64",
+    "CodeTables/Part11.lean": "d7778de922d9ef0bd6289d0123c550acbf88e774d3301741891f4fd1c1768b75",
+    "CodeTables/Part12.lean": "0f60e0c39d64b7a75c7da92ed18203346ec49d8d8f1bbe1d9be2cea9fa449615",
+    "CodeTables/Part13.lean": "513d1e2ef61ff4630d60d35487bdb95b54571565834c3bdb9b43d2befa451fad",
+    "CodeTables/Part14.lean": "b0a5de26bd7b4360ee7fe3ae2098d451ddffe02282caf1a5e058c6fc79be74dc",
+    "CodeTables/Part15.lean": "dd55c08d0c0920b2a1e9a9bb6f5acf02333565fe86881dc04831fb23ce030bdc",
+    "CodeTables/Part16.lean": "079365ca187809be9124cbb7caea97ed241c498f04ed53e774f92b9706b0314c",
+    "CodeTables/Part17.lean": "b52522ae9e52770732819b3e659c9f560bbac1dbbe5af9e88b7602235b4966f4",
+    "CodeTables/Part18.lean": "922f9c025e6ec4b041e9afc6a0516652ba460e697d90a2181e615bb1893ec5ef",
+    "CodeTables/Part19.lean": "8572220e1c22ad90b3b5c10f49e6685043d543b9cf7a718a02457975c77d50a9",
+    "CodeTables/Part2.lean": "acc796f641061e8e4f90f6169afabae8973a2d4152df4c56c568de0c2bd5f721",
+    "CodeTables/Part20.lean": "d3a8965554ac5dd4e78cd52780f42736eeb61d63367c1dd5457f0ba4c6eda91e",
+    "CodeTables/Part21.lean": "0a9354bfedd7acd5e445423b503eb916a7cf08906372fb8b8fcd29f3d853a5e4",
+    "CodeTables/Part22.lean": "63e0abc7a1bf04dcdfee7698ae2c60f3d1e331943a5838888848400a3052645f",
+    "CodeTables/Part23.lean": "350ec5a6fe1f1842197d0002e6559f3aac0c82514cdd12cdf1b49e5dea9f6ab3",
+    "CodeTables/Part24.lean": "49b0edbf341f9b1009b210dc09cdd66a5b786214298abe3b2d633204a29209e0",
+    "CodeTables/Part25.lean": "c8ecd9b0b1991bc8b3caf457310848167c0223b4e27e740a624e678640585fb9",
+    "CodeTables/Part26.lean": "f34a0f85286826a3062466407a8e6d3043efe4922e6bb7cfdc6f0981649ff192",
+    "CodeTables/Part27.lean": "6c8cf37cd7cea7513d94ceed615371a1caa4267f0f1e17427c32c1a78b77476c",
+    "CodeTables/Part28.lean": "266fe7569fb20ed6dc045813c55c2a74ca0a4705079116213d1fdef1bd99f403",
+    "CodeTables/Part29.lean": "8705806089d6a70bdc9eb8abe7d23eeeb1656c69887dfe1fea3f746609f429bc",
+    "CodeTables/Part3.lean": "b258be57eb5f31af22c7f9870597fc5705464dd08f5fcf86e4918c907f84e2a9",
+    "CodeTables/Part30.lean": "a595b701de6ec41e29dc797973c3b08ce155c6dd752d54987a53b4374ad5fa6c",
+    "CodeTables/Part31.lean": "c88c8932b10e90f84b7ab589a9fbd3f8b590d864a5a05bdf245354ff03e830bc",
+    "CodeTables/Part4.lean": "52fc807e470b622264d1d83bb3fb510e5e96e8b0bfdafa9a45212a31b5bdaaf9",
+    "CodeTables/Part5.lean": "a200f01d84aad5eb734dcf37fb0f61271b5899c2da63faca792c9c626b3b7ca8",
+    "CodeTables/Part6.lean": "7c83cdf3f9a3a6561da9991e83d508cc5f45cf6be2732b2bf9c8682cb7d56eb2",
+    "CodeTables/Part7.lean": "90df8d4a974960a0d02936d478367a63ef6bb331710f2f17fabf71f87557ab38",
+    "CodeTables/Part8.lean": "57ca14d2b9f127ff9ffaa8c667ae94856d397200e606c43fd4298eca5907518e",
+    "CodeTables/Part9.lean": "2a0bc2423b55ede9e7e489d2ba2fbaf6cefc6c0430eefe9e5c713f170732971f",
+    "Composition.lean": "6504d0f9660af678b61a445d654754c460a9f6b3c90a04ecd88cde92c9c3c9fc",
+    "Data.lean": "b55c3292e66a3c4d8b4daf4061623787e3a19fb5eb7d0b215c270b354dae3ec4",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "Main.lean": "00106e8455559e78712489db367fe1651b851737f0debf8d461aa94c91253f71",
+    "NOTICE": "8f3f307355b60de686efded9356dfae27a2709d44c78e3bdbceb622648874ab2",
+    "Schedule.lean": "4b1d77ebaab1c84c5d4a5534b76ed9aef77fdac8d59e1c8eb3c95ed1aba34202",
+    "ShannonBounds/Defs.lean": "3be3d2009123fa16875dba6f35bcfb133cd86e09558914c422f997491e3b15a3",
+    "ShannonBounds/Flatten.lean": "173193765e3b689854e25c0d82675aa809d65181fb775e23ca967f01cfadb7ed",
+    "ShannonBounds/Layered.lean": "57f9403d259dd6a00fa7ba87adb2342b17bdfc4777682283f619bdf5ffad1200",
+    "ShannonBounds/Lift.lean": "e3904acbbe870d081899bb37167dd5b53740d498fdc34e80d67f23a0bfc0b382",
+    "Spec.lean": "d669fa81313337860061bc833f9f3124ff4987e92786da76b3520a4e2f878916",
+    "certificate.json": "65e001760895c65acd338db6a326d38dbad82eeed0bb53064642a956a9adb178",
+    "certificates/c11.json": "65e001760895c65acd338db6a326d38dbad82eeed0bb53064642a956a9adb178",
+    "certificates/incumbent.json": "370da31a882d448b8adf71a8078e75a8b960d9904aabee34eab8a977d0a5a592",
+    "lake-manifest.json": "2259a9dc050f205fa250fc49a78a38412b499883cc05211a9b0cf0d3db748070",
+    "lakefile.toml": "c32f1c6f5683e8fdb3530bb093f4e03df79c349dc59fb7db5e183c16ee73b310",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "sources.sha256": "aa3ab75cbe3e56fb847c73e64153b27edcf3355ae65acdfe1921fe3d6fe21767"
+  },
+  "build_metadata": {
+    "ir/CheckedBase.c": [
+      24607,
+      1795785359669409100,
+      1795785359669409100
+    ],
+    "ir/CheckedBase.c.hash": [
+      16,
+      1795785359767887703,
+      1795785359767887703
+    ],
+    "ir/CheckedBase.setup.json": [
+      1555118,
+      1795785358282117962,
+      1795785358282117962
+    ],
+    "ir/CheckedTable.c": [
+      99271,
+      1795785359689409165,
+      1795785359689409165
+    ],
+    "ir/CheckedTable.c.hash": [
+      16,
+      1795785359826516832,
+      1795785359826516832
+    ],
+    "ir/CheckedTable.setup.json": [
+      1553405,
+      1795785358316872172,
+      1795785358316872172
+    ],
+    "ir/CodeTables/Part1.c": [
+      47570,
+      1795785394313522526,
+      1795785394313522526
+    ],
+    "ir/CodeTables/Part1.c.hash": [
+      16,
+      1795785394410141449,
+      1795785394410141449
+    ],
+    "ir/CodeTables/Part1.setup.json": [
+      1555414,
+      1795785393005544809,
+      1795785393005544809
+    ],
+    "ir/CodeTables/Part10.c": [
+      215287,
+      1795785390587510322,
+      1795785390587510322
+    ],
+    "ir/CodeTables/Part10.c.hash": [
+      16,
+      1795785390685487412,
+      1795785390685487412
+    ],
+    "ir/CodeTables/Part10.setup.json": [
+      1555415,
+      1795785387992501823,
+      1795785387992501823
+    ],
+    "ir/CodeTables/Part11.c": [
+      127824,
+      1795785388779504401,
+      1795785388779504401
+    ],
+    "ir/CodeTables/Part11.c.hash": [
+      16,
+      1795785388879172971,
+      1795785388879172971
+    ],
+    "ir/CodeTables/Part11.setup.json": [
+      1555415,
+      1795785386991846556,
+      1795785386991846556
+    ],
+    "ir/CodeTables/Part12.c": [
+      145886,
+      1795785388612503854,
+      1795785388612503854
+    ],
+    "ir/CodeTables/Part12.c.hash": [
+      16,
+      1795785388707655355,
+      1795785388707655355
+    ],
+    "ir/CodeTables/Part12.setup.json": [
+      1555415,
+      1795785386613867984,
+      1795785386613867984
+    ],
+    "ir/CodeTables/Part13.c": [
+      174183,
+      1795785388708504168,
+      1795785388708504168
+    ],
+    "ir/CodeTables/Part13.c.hash": [
+      16,
+      1795785388808520847,
+      1795785388808520847
+    ],
+    "ir/CodeTables/Part13.setup.json": [
+      1555415,
+      1795785386391496580,
+      1795785386391496580
+    ],
+    "ir/CodeTables/Part14.c": [
+      178937,
+      1795785387846501345,
+      1795785387846501345
+    ],
+    "ir/CodeTables/Part14.c.hash": [
+      16,
+      1795785387951507920,
+      1795785387951507920
+    ],
+    "ir/CodeTables/Part14.setup.json": [
+      1555415,
+      1795785385496922385,
+      1795785385496922385
+    ],
+    "ir/CodeTables/Part15.c": [
+      73381,
+      1795785386851498087,
+      1795785386851498087
+    ],
+    "ir/CodeTables/Part15.c.hash": [
+      16,
+      1795785386950472426,
+      1795785386950472426
+    ],
+    "ir/CodeTables/Part15.setup.json": [
+      1555415,
+      1795785385246506042,
+      1795785385246506042
+    ],
+    "ir/CodeTables/Part16.c": [
+      130949,
+      1795785386476496859,
+      1795785386476496859
+    ],
+    "ir/CodeTables/Part16.c.hash": [
+      16,
+      1795785386577119007,
+      1795785386577119007
+    ],
+    "ir/CodeTables/Part16.setup.json": [
+      1555415,
+      1795785384676490964,
+      1795785384676490964
+    ],
+    "ir/CodeTables/Part17.c": [
+      146553,
+      1795785386233496063,
+      1795785386233496063
+    ],
+    "ir/CodeTables/Part17.c.hash": [
+      16,
+      1795785386350905814,
+      1795785386350905814
+    ],
+    "ir/CodeTables/Part17.setup.json": [
+      1555415,
+      1795785384219579254,
+      1795785384219579254
+    ],
+    "ir/CodeTables/Part18.c": [
+      61692,
+      1795785385367493227,
+      1795785385367493227
+    ],
+    "ir/CodeTables/Part18.c.hash": [
+      16,
+      1795785385458774595,
+      1795785385458774595
+    ],
+    "ir/CodeTables/Part18.setup.json": [
+      1555415,
+      1795785383893488400,
+      1795785383893488400
+    ],
+    "ir/CodeTables/Part19.c": [
+      66006,
+      1795785384546490538,
+      1795785384546490538
+    ],
+    "ir/CodeTables/Part19.c.hash": [
+      16,
+      1795785384638700095,
+      1795785384638700095
+    ],
+    "ir/CodeTables/Part19.setup.json": [
+      1555415,
+      1795785383018112202,
+      1795785383018112202
+    ],
+    "ir/CodeTables/Part2.c": [
+      129918,
+      1795785394676523715,
+      1795785394676523715
+    ],
+    "ir/CodeTables/Part2.c.hash": [
+      16,
+      1795785394778265803,
+      1795785394778265803
+    ],
+    "ir/CodeTables/Part2.setup.json": [
+      1555414,
+      1795785392913517940,
+      1795785392913517940
+    ],
+    "ir/CodeTables/Part20.c": [
+      171344,
+      1795785385108492379,
+      1795785385108492379
+    ],
+    "ir/CodeTables/Part20.c.hash": [
+      16,
+      1795785385206630386,
+      1795785385206630386
+    ],
+    "ir/CodeTables/Part20.setup.json": [
+      1555415,
+      1795785382874497567,
+      1795785382874497567
+    ],
+    "ir/CodeTables/Part21.c": [
+      53185,
+      1795785384082489019,
+      1795785384082489019
+    ],
+    "ir/CodeTables/Part21.c.hash": [
+      16,
+      1795785384181271133,
+      1795785384181271133
+    ],
+    "ir/CodeTables/Part21.setup.json": [
+      1555415,
+      1795785382719048967,
+      1795785382719048967
+    ],
+    "ir/CodeTables/Part22.c": [
+      62135,
+      1795785382885485099,
+      1795785382885485099
+    ],
+    "ir/CodeTables/Part22.c.hash": [
+      16,
+      1795785382980708844,
+      1795785382980708844
+    ],
+    "ir/CodeTables/Part22.setup.json": [
+      1555415,
+      1795785381404988670,
+      1795785381404988670
+    ],
+    "ir/CodeTables/Part23.c": [
+      67514,
+      1795785382731484595,
+      1795785382731484595
+    ],
+    "ir/CodeTables/Part23.c.hash": [
+      16,
+      1795785382831414022,
+      1795785382831414022
+    ],
+    "ir/CodeTables/Part23.setup.json": [
+      1555415,
+      1795785381216479634,
+      1795785381216479634
+    ],
+    "ir/CodeTables/Part24.c": [
+      67514,
+      1795785382583484110,
+      1795785382583484110
+    ],
+    "ir/CodeTables/Part24.c.hash": [
+      16,
+      1795785382679778774,
+      1795785382679778774
+    ],
+    "ir/CodeTables/Part24.setup.json": [
+      1555415,
+      1795785381064479136,
+      1795785381064479136
+    ],
+    "ir/CodeTables/Part25.c": [
+      149969,
+      1795785380931478701,
+      1795785380931478701
+    ],
+    "ir/CodeTables/Part25.c.hash": [
+      16,
+      1795785381027327919,
+      1795785381027327919
+    ],
+    "ir/CodeTables/Part25.setup.json": [
+      1555415,
+      1795785378961883600,
+      1795785378961883600
+    ],
+    "ir/CodeTables/Part26.c": [
+      204325,
+      1795785381080479189,
+      1795785381080479189
+    ],
+    "ir/CodeTables/Part26.c.hash": [
+      16,
+      1795785381175650457,
+      1795785381175650457
+    ],
+    "ir/CodeTables/Part26.setup.json": [
+      1555415,
+      1795785378625100697,
+      1795785378625100697
+    ],
+    "ir/CodeTables/Part27.c": [
+      45318,
+      1795785377795468433,
+      1795785377795468433
+    ],
+    "ir/CodeTables/Part27.c.hash": [
+      16,
+      1795785377896220941,
+      1795785377896220941
+    ],
+    "ir/CodeTables/Part27.setup.json": [
+      1555415,
+      1795785376453464039,
+      1795785376453464039
+    ],
+    "ir/CodeTables/Part28.c": [
+      153582,
+      1795785378487470699,
+      1795785378487470699
+    ],
+    "ir/CodeTables/Part28.c.hash": [
+      16,
+      1795785378583554177,
+      1795785378583554177
+    ],
+    "ir/CodeTables/Part28.setup.json": [
+      1555415,
+      1795785376433637325,
+      1795785376433637325
+    ],
+    "ir/CodeTables/Part29.c": [
+      171892,
+      1795785378791471694,
+      1795785378791471694
+    ],
+    "ir/CodeTables/Part29.c.hash": [
+      16,
+      1795785378907946014,
+      1795785378907946014
+    ],
+    "ir/CodeTables/Part29.setup.json": [
+      1555415,
+      1795785376453464039,
+      1795785376453464039
+    ],
+    "ir/CodeTables/Part3.c": [
+      177218,
+      1795785393523519938,
+      1795785393523519938
+    ],
+    "ir/CodeTables/Part3.c.hash": [
+      16,
+      1795785393624470568,
+      1795785393624470568
+    ],
+    "ir/CodeTables/Part3.setup.json": [
+      1555414,
+      1795785391292774078,
+      1795785391292774078
+    ],
+    "ir/CodeTables/Part30.c": [
+      273686,
+      1795785381264479791,
+      1795785381264479791
+    ],
+    "ir/CodeTables/Part30.c.hash": [
+      16,
+      1795785381367030440,
+      1795785381367030440
+    ],
+    "ir/CodeTables/Part30.setup.json": [
+      1555415,
+      1795785377939843277,
+      1795785377939843277
+    ],
+    "ir/CodeTables/Part31.c": [
+      902098,
+      1795785383753487942,
+      1795785383753487942
+    ],
+    "ir/CodeTables/Part31.c.hash": [
+      16,
+      1795785383853926627,
+      1795785383853926627
+    ],
+    "ir/CodeTables/Part31.setup.json": [
+      1555415,
+      1795785376445464013,
+      1795785376445464013
+    ],
+    "ir/CodeTables/Part4.c": [
+      126274,
+      1795785392866517786,
+      1795785392866517786
+    ],
+    "ir/CodeTables/Part4.c.hash": [
+      16,
+      1795785392963940218,
+      1795785392963940218
+    ],
+    "ir/CodeTables/Part4.setup.json": [
+      1555414,
+      1795785391076035011,
+      1795785391076035011
+    ],
+    "ir/CodeTables/Part5.c": [
+      148362,
+      1795785392775517488,
+      1795785392775517488
+    ],
+    "ir/CodeTables/Part5.c.hash": [
+      16,
+      1795785392875884884,
+      1795785392875884884
+    ],
+    "ir/CodeTables/Part5.setup.json": [
+      1555414,
+      1795785390808048266,
+      1795785390808048266
+    ],
+    "ir/CodeTables/Part6.c": [
+      205891,
+      1795785393229518975,
+      1795785393229518975
+    ],
+    "ir/CodeTables/Part6.c.hash": [
+      16,
+      1795785393329675486,
+      1795785393329675486
+    ],
+    "ir/CodeTables/Part6.setup.json": [
+      1555414,
+      1795785390721545216,
+      1795785390721545216
+    ],
+    "ir/CodeTables/Part7.c": [
+      148361,
+      1795785390932511452,
+      1795785390932511452
+    ],
+    "ir/CodeTables/Part7.c.hash": [
+      16,
+      1795785391036396266,
+      1795785391036396266
+    ],
+    "ir/CodeTables/Part7.setup.json": [
+      1555414,
+      1795785388921504866,
+      1795785388921504866
+    ],
+    "ir/CodeTables/Part8.c": [
+      129923,
+      1795785390670510594,
+      1795785390670510594
+    ],
+    "ir/CodeTables/Part8.c.hash": [
+      16,
+      1795785390768697763,
+      1795785390768697763
+    ],
+    "ir/CodeTables/Part8.setup.json": [
+      1555414,
+      1795785388844504614,
+      1795785388844504614
+    ],
+    "ir/CodeTables/Part9.c": [
+      202712,
+      1795785391158512192,
+      1795785391158512192
+    ],
+    "ir/CodeTables/Part9.c.hash": [
+      16,
+      1795785391255049118,
+      1795785391255049118
+    ],
+    "ir/CodeTables/Part9.setup.json": [
+      1555414,
+      1795785388744819113,
+      1795785388744819113
+    ],
+    "ir/Composition.c": [
+      5652,
+      1795785361000413456,
+      1795785361000413456
+    ],
+    "ir/Composition.c.hash": [
+      16,
+      1795785361101190123,
+      1795785361101190123
+    ],
+    "ir/Composition.setup.json": [
+      1555308,
+      1795785359867409748,
+      1795785359867409748
+    ],
+    "ir/Data.c": [
+      232290,
+      1795785376252463381,
+      1795785376252463381
+    ],
+    "ir/Data.c.hash": [
+      16,
+      1795785376377208472,
+      1795785376377208472
+    ],
+    "ir/Data.setup.json": [
+      1555212,
+      1795785359808424890,
+      1795785359808424890
+    ],
+    "ir/Main.c": [
+      3807,
+      1795785404913557250,
+      1795785404913557250
+    ],
+    "ir/Main.c.hash": [
+      16,
+      1795785405021793280,
+      1795785405021793280
+    ],
+    "ir/Main.setup.json": [
+      1559170,
+      1795785403709007254,
+      1795785403709007254
+    ],
+    "ir/Schedule.c": [
+      736850,
+      1795785403559552814,
+      1795785403559552814
+    ],
+    "ir/Schedule.c.hash": [
+      16,
+      1795785403674099593,
+      1795785403674099593
+    ],
+    "ir/Schedule.setup.json": [
+      1559079,
+      1795785394815524170,
+      1795785394815524170
+    ],
+    "ir/ShannonBounds/Defs.c": [
+      45012,
+      1795785353437388707,
+      1795785353437388707
+    ],
+    "ir/ShannonBounds/Defs.c.hash": [
+      16,
+      1795785353536129047,
+      1795785353536129047
+    ],
+    "ir/ShannonBounds/Defs.setup.json": [
+      1553060,
+      1795785350024377540,
+      1795785350024377540
+    ],
+    "ir/ShannonBounds/Flatten.c": [
+      11342,
+      1795785357516416681,
+      1795785357516416681
+    ],
+    "ir/ShannonBounds/Flatten.c.hash": [
+      16,
+      1795785357616285339,
+      1795785357616285339
+    ],
+    "ir/ShannonBounds/Flatten.setup.json": [
+      1553293,
+      1795785356291398046,
+      1795785356291398046
+    ],
+    "ir/ShannonBounds/Layered.c": [
+      70940,
+      1795785358124404044,
+      1795785358124404044
+    ],
+    "ir/ShannonBounds/Layered.c.hash": [
+      16,
+      1795785358233003540,
+      1795785358233003540
+    ],
+    "ir/ShannonBounds/Layered.setup.json": [
+      1553293,
+      1795785356299712567,
+      1795785356299712567
+    ],
+    "ir/ShannonBounds/Lift.c": [
+      66578,
+      1795785356149397581,
+      1795785356149397581
+    ],
+    "ir/ShannonBounds/Lift.c.hash": [
+      16,
+      1795785356233303546,
+      1795785356233303546
+    ],
+    "ir/ShannonBounds/Lift.setup.json": [
+      740188,
+      1795785349998059782,
+      1795785349998059782
+    ],
+    "ir/Spec.c": [
+      2811,
+      1795785354814393212,
+      1795785354814393212
+    ],
+    "ir/Spec.c.hash": [
+      16,
+      1795785354914356027,
+      1795785354914356027
+    ],
+    "ir/Spec.setup.json": [
+      1554875,
+      1795785353574389155,
+      1795785353574389155
+    ],
+    "lib/lean/CheckedBase.ilean": [
+      13388,
+      1795785359668833587,
+      1795785359668833587
+    ],
+    "lib/lean/CheckedBase.ilean.hash": [
+      16,
+      1795785359767793132,
+      1795785359767793132
+    ],
+    "lib/lean/CheckedBase.olean": [
+      248024,
+      1795785359665409087,
+      1795785359665409087
+    ],
+    "lib/lean/CheckedBase.olean.hash": [
+      16,
+      1795785359767681912,
+      1795785359767681912
+    ],
+    "lib/lean/CheckedBase.trace": [
+      2716,
+      1795785359768166444,
+      1795785359768166444
+    ],
+    "lib/lean/CheckedTable.ilean": [
+      42919,
+      1795785359688031532,
+      1795785359688031532
+    ],
+    "lib/lean/CheckedTable.ilean.hash": [
+      16,
+      1795785359826357122,
+      1795785359826357122
+    ],
+    "lib/lean/CheckedTable.olean": [
+      772840,
+      1795785359666409090,
+      1795785359666409090
+    ],
+    "lib/lean/CheckedTable.olean.hash": [
+      16,
+      1795785359826255701,
+      1795785359826255701
+    ],
+    "lib/lean/CheckedTable.trace": [
+      2516,
+      1795785359826726513,
+      1795785359826726513
+    ],
+    "lib/lean/CodeTables/Part1.ilean": [
+      2725,
+      1795785394313251429,
+      1795785394313251429
+    ],
+    "lib/lean/CodeTables/Part1.ilean.hash": [
+      16,
+      1795785394410036709,
+      1795785394410036709
+    ],
+    "lib/lean/CodeTables/Part1.olean": [
+      146120,
+      1795785394311522519,
+      1795785394311522519
+    ],
+    "lib/lean/CodeTables/Part1.olean.hash": [
+      16,
+      1795785394409936968,
+      1795785394409936968
+    ],
+    "lib/lean/CodeTables/Part1.trace": [
+      2641,
+      1795785394410408980,
+      1795785394410408980
+    ],
+    "lib/lean/CodeTables/Part10.ilean": [
+      11317,
+      1795785390584066279,
+      1795785390584066279
+    ],
+    "lib/lean/CodeTables/Part10.ilean.hash": [
+      16,
+      1795785390685229381,
+      1795785390685229381
+    ],
+    "lib/lean/CodeTables/Part10.olean": [
+      580576,
+      1795785390574510279,
+      1795785390574510279
+    ],
+    "lib/lean/CodeTables/Part10.olean.hash": [
+      16,
+      1795785390685125201,
+      1795785390685125201
+    ],
+    "lib/lean/CodeTables/Part10.trace": [
+      2648,
+      1795785390685755553,
+      1795785390685755553
+    ],
+    "lib/lean/CodeTables/Part11.ilean": [
+      5713,
+      1795785388778137949,
+      1795785388778137949
+    ],
+    "lib/lean/CodeTables/Part11.ilean.hash": [
+      16,
+      1795785388878905530,
+      1795785388878905530
+    ],
+    "lib/lean/CodeTables/Part11.olean": [
+      353088,
+      1795785388774504384,
+      1795785388774504384
+    ],
+    "lib/lean/CodeTables/Part11.olean.hash": [
+      16,
+      1795785388878813450,
+      1795785388878813450
+    ],
+    "lib/lean/CodeTables/Part11.trace": [
+      2648,
+      1795785388879471012,
+      1795785388879471012
+    ],
+    "lib/lean/CodeTables/Part12.ilean": [
+      6829,
+      1795785388610674085,
+      1795785388610674085
+    ],
+    "lib/lean/CodeTables/Part12.ilean.hash": [
+      16,
+      1795785388707497415,
+      1795785388707497415
+    ],
+    "lib/lean/CodeTables/Part12.olean": [
+      400280,
+      1795785388606503834,
+      1795785388606503834
+    ],
+    "lib/lean/CodeTables/Part12.olean.hash": [
+      16,
+      1795785388707412075,
+      1795785388707412075
+    ],
+    "lib/lean/CodeTables/Part12.trace": [
+      2648,
+      1795785388707917456,
+      1795785388707917456
+    ],
+    "lib/lean/CodeTables/Part13.ilean": [
+      7933,
+      1795785388706140501,
+      1795785388706140501
+    ],
+    "lib/lean/CodeTables/Part13.ilean.hash": [
+      16,
+      1795785388808314826,
+      1795785388808314826
+    ],
+    "lib/lean/CodeTables/Part13.olean": [
+      477568,
+      1795785388700504142,
+      1795785388700504142
+    ],
+    "lib/lean/CodeTables/Part13.olean.hash": [
+      16,
+      1795785388808208726,
+      1795785388808208726
+    ],
+    "lib/lean/CodeTables/Part13.trace": [
+      2648,
+      1795785388808803098,
+      1795785388808803098
+    ],
+    "lib/lean/CodeTables/Part14.ilean": [
+      8361,
+      1795785387844299970,
+      1795785387844299970
+    ],
+    "lib/lean/CodeTables/Part14.ilean.hash": [
+      16,
+      1795785387951128709,
+      1795785387951128709
+    ],
+    "lib/lean/CodeTables/Part14.olean": [
+      488800,
+      1795785387838501319,
+      1795785387838501319
+    ],
+    "lib/lean/CodeTables/Part14.olean.hash": [
+      16,
+      1795785387951023738,
+      1795785387951023738
+    ],
+    "lib/lean/CodeTables/Part14.trace": [
+      2648,
+      1795785387951766040,
+      1795785387951766040
+    ],
+    "lib/lean/CodeTables/Part15.ilean": [
+      3756,
+      1795785386850495347,
+      1795785386850495347
+    ],
+    "lib/lean/CodeTables/Part15.ilean.hash": [
+      16,
+      1795785386950327626,
+      1795785386950327626
+    ],
+    "lib/lean/CodeTables/Part15.olean": [
+      217736,
+      1795785386848498077,
+      1795785386848498077
+    ],
+    "lib/lean/CodeTables/Part15.olean.hash": [
+      16,
+      1795785386950240516,
+      1795785386950240516
+    ],
+    "lib/lean/CodeTables/Part15.trace": [
+      2648,
+      1795785386950774207,
+      1795785386950774207
+    ],
+    "lib/lean/CodeTables/Part16.ilean": [
+      5716,
+      1795785386474570911,
+      1795785386474570911
+    ],
+    "lib/lean/CodeTables/Part16.ilean.hash": [
+      16,
+      1795785386576971807,
+      1795785386576971807
+    ],
+    "lib/lean/CodeTables/Part16.olean": [
+      362064,
+      1795785386470496839,
+      1795785386471496842
+    ],
+    "lib/lean/CodeTables/Part16.olean.hash": [
+      16,
+      1795785386576875697,
+      1795785386576875697
+    ],
+    "lib/lean/CodeTables/Part16.trace": [
+      2648,
+      1795785386577469988,
+      1795785386577469988
+    ],
+    "lib/lean/CodeTables/Part17.ilean": [
+      6830,
+      1795785386231701949,
+      1795785386231701949
+    ],
+    "lib/lean/CodeTables/Part17.ilean.hash": [
+      16,
+      1795785386350611963,
+      1795785386350611963
+    ],
+    "lib/lean/CodeTables/Part17.olean": [
+      401480,
+      1795785386226496040,
+      1795785386226496040
+    ],
+    "lib/lean/CodeTables/Part17.olean.hash": [
+      16,
+      1795785386350515012,
+      1795785386350515012
+    ],
+    "lib/lean/CodeTables/Part17.trace": [
+      2648,
+      1795785386351144504,
+      1795785386351144504
+    ],
+    "lib/lean/CodeTables/Part18.ilean": [
+      3385,
+      1795785385366522249,
+      1795785385366522249
+    ],
+    "lib/lean/CodeTables/Part18.ilean.hash": [
+      16,
+      1795785385458625165,
+      1795785385458625165
+    ],
+    "lib/lean/CodeTables/Part18.olean": [
+      183712,
+      1795785385364493217,
+      1795785385364493217
+    ],
+    "lib/lean/CodeTables/Part18.olean.hash": [
+      16,
+      1795785385458496024,
+      1795785385458496024
+    ],
+    "lib/lean/CodeTables/Part18.trace": [
+      2648,
+      1795785385459047596,
+      1795785385459047596
+    ],
+    "lib/lean/CodeTables/Part19.ilean": [
+      3713,
+      1795785384545880807,
+      1795785384545880807
+    ],
+    "lib/lean/CodeTables/Part19.ilean.hash": [
+      16,
+      1795785384638576355,
+      1795785384638576355
+    ],
+    "lib/lean/CodeTables/Part19.olean": [
+      195360,
+      1795785384543490528,
+      1795785384543490528
+    ],
+    "lib/lean/CodeTables/Part19.olean.hash": [
+      16,
+      1795785384638489944,
+      1795785384638489944
+    ],
+    "lib/lean/CodeTables/Part19.trace": [
+      2648,
+      1795785384638957596,
+      1795785384638957596
+    ],
+    "lib/lean/CodeTables/Part2.ilean": [
+      5606,
+      1795785394673677061,
+      1795785394673677061
+    ],
+    "lib/lean/CodeTables/Part2.ilean.hash": [
+      16,
+      1795785394778129933,
+      1795785394778129933
+    ],
+    "lib/lean/CodeTables/Part2.olean": [
+      361928,
+      1795785394667523685,
+      1795785394667523685
+    ],
+    "lib/lean/CodeTables/Part2.olean.hash": [
+      16,
+      1795785394778047783,
+      1795785394778047783
+    ],
+    "lib/lean/CodeTables/Part2.trace": [
+      2641,
+      1795785394778486274,
+      1795785394778486274
+    ],
+    "lib/lean/CodeTables/Part20.ilean": [
+      9878,
+      1795785385105999216,
+      1795785385105999216
+    ],
+    "lib/lean/CodeTables/Part20.ilean.hash": [
+      16,
+      1795785385206423356,
+      1795785385206423356
+    ],
+    "lib/lean/CodeTables/Part20.olean": [
+      464784,
+      1795785385098492346,
+      1795785385098492346
+    ],
+    "lib/lean/CodeTables/Part20.olean.hash": [
+      16,
+      1795785385206326066,
+      1795785385206326066
+    ],
+    "lib/lean/CodeTables/Part20.trace": [
+      2648,
+      1795785385206935887,
+      1795785385206935887
+    ],
+    "lib/lean/CodeTables/Part21.ilean": [
+      3097,
+      1795785384082105266,
+      1795785384082105266
+    ],
+    "lib/lean/CodeTables/Part21.ilean.hash": [
+      16,
+      1795785384181181463,
+      1795785384181181463
+    ],
+    "lib/lean/CodeTables/Part21.olean": [
+      161672,
+      1795785384080489012,
+      1795785384080489012
+    ],
+    "lib/lean/CodeTables/Part21.olean.hash": [
+      16,
+      1795785384181087803,
+      1795785384181087803
+    ],
+    "lib/lean/CodeTables/Part21.trace": [
+      2648,
+      1795785384181520494,
+      1795785384181520494
+    ],
+    "lib/lean/CodeTables/Part22.ilean": [
+      3348,
+      1795785382884484525,
+      1795785382884484525
+    ],
+    "lib/lean/CodeTables/Part22.ilean.hash": [
+      16,
+      1795785382980592023,
+      1795785382980592023
+    ],
+    "lib/lean/CodeTables/Part22.olean": [
+      185800,
+      1795785382882485089,
+      1795785382882485089
+    ],
+    "lib/lean/CodeTables/Part22.olean.hash": [
+      16,
+      1795785382980495143,
+      1795785382980495143
+    ],
+    "lib/lean/CodeTables/Part22.trace": [
+      2648,
+      1795785382980954324,
+      1795785382980954324
+    ],
+    "lib/lean/CodeTables/Part23.ilean": [
+      3639,
+      1795785382731045152,
+      1795785382731045152
+    ],
+    "lib/lean/CodeTables/Part23.ilean.hash": [
+      16,
+      1795785382831284202,
+      1795785382831284202
+    ],
+    "lib/lean/CodeTables/Part23.olean": [
+      200144,
+      1795785382728484585,
+      1795785382728484585
+    ],
+    "lib/lean/CodeTables/Part23.olean.hash": [
+      16,
+      1795785382831196091,
+      1795785382831196091
+    ],
+    "lib/lean/CodeTables/Part23.trace": [
+      2648,
+      1795785382831708283,
+      1795785382831708283
+    ],
+    "lib/lean/CodeTables/Part24.ilean": [
+      3639,
+      1795785382583114914,
+      1795785382583114914
+    ],
+    "lib/lean/CodeTables/Part24.ilean.hash": [
+      16,
+      1795785382679644733,
+      1795785382679644733
+    ],
+    "lib/lean/CodeTables/Part24.olean": [
+      200144,
+      1795785382580484100,
+      1795785382580484100
+    ],
+    "lib/lean/CodeTables/Part24.olean.hash": [
+      16,
+      1795785382679555903,
+      1795785382679555903
+    ],
+    "lib/lean/CodeTables/Part24.trace": [
+      2648,
+      1795785382680015544,
+      1795785382680015544
+    ],
+    "lib/lean/CodeTables/Part25.ilean": [
+      6829,
+      1795785380928093982,
+      1795785380928093982
+    ],
+    "lib/lean/CodeTables/Part25.ilean.hash": [
+      16,
+      1795785381027061418,
+      1795785381027061418
+    ],
+    "lib/lean/CodeTables/Part25.olean": [
+      411200,
+      1795785380920478665,
+      1795785380920478665
+    ],
+    "lib/lean/CodeTables/Part25.olean.hash": [
+      16,
+      1795785381026959677,
+      1795785381026959677
+    ],
+    "lib/lean/CodeTables/Part25.trace": [
+      2648,
+      1795785381027557539,
+      1795785381027557539
+    ],
+    "lib/lean/CodeTables/Part26.ilean": [
+      12721,
+      1795785381077199993,
+      1795785381077199993
+    ],
+    "lib/lean/CodeTables/Part26.ilean.hash": [
+      16,
+      1795785381175383796,
+      1795785381175383796
+    ],
+    "lib/lean/CodeTables/Part26.olean": [
+      547440,
+      1795785381066479143,
+      1795785381066479143
+    ],
+    "lib/lean/CodeTables/Part26.olean.hash": [
+      16,
+      1795785381175279006,
+      1795785381175279006
+    ],
+    "lib/lean/CodeTables/Part26.trace": [
+      2648,
+      1795785381175934388,
+      1795785381175934388
+    ],
+    "lib/lean/CodeTables/Part27.ilean": [
+      2772,
+      1795785377794736138,
+      1795785377794736138
+    ],
+    "lib/lean/CodeTables/Part27.ilean.hash": [
+      16,
+      1795785377896083110,
+      1795785377896083110
+    ],
+    "lib/lean/CodeTables/Part27.olean": [
+      139992,
+      1795785377793468426,
+      1795785377793468426
+    ],
+    "lib/lean/CodeTables/Part27.olean.hash": [
+      16,
+      1795785377895983500,
+      1795785377895983500
+    ],
+    "lib/lean/CodeTables/Part27.trace": [
+      2648,
+      1795785377896508692,
+      1795785377896508692
+    ],
+    "lib/lean/CodeTables/Part28.ilean": [
+      6831,
+      1795785378485307523,
+      1795785378485307523
+    ],
+    "lib/lean/CodeTables/Part28.ilean.hash": [
+      16,
+      1795785378583364846,
+      1795785378583364846
+    ],
+    "lib/lean/CodeTables/Part28.olean": [
+      422008,
+      1795785378480470676,
+      1795785378480470676
+    ],
+    "lib/lean/CodeTables/Part28.olean.hash": [
+      16,
+      1795785378583277116,
+      1795785378583277116
+    ],
+    "lib/lean/CodeTables/Part28.trace": [
+      2648,
+      1795785378583832838,
+      1795785378583832838
+    ],
+    "lib/lean/CodeTables/Part29.ilean": [
+      7971,
+      1795785378788731790,
+      1795785378788731790
+    ],
+    "lib/lean/CodeTables/Part29.ilean.hash": [
+      16,
+      1795785378907512873,
+      1795785378907512873
+    ],
+    "lib/lean/CodeTables/Part29.olean": [
+      469208,
+      1795785378779471655,
+      1795785378779471655
+    ],
+    "lib/lean/CodeTables/Part29.olean.hash": [
+      16,
+      1795785378907379043,
+      1795785378907379043
+    ],
+    "lib/lean/CodeTables/Part29.trace": [
+      2648,
+      1795785378908491936,
+      1795785378908491936
+    ],
+    "lib/lean/CodeTables/Part3.ilean": [
+      10972,
+      1795785393521063419,
+      1795785393521063419
+    ],
+    "lib/lean/CodeTables/Part3.ilean.hash": [
+      16,
+      1795785393624192427,
+      1795785393624192427
+    ],
+    "lib/lean/CodeTables/Part3.olean": [
+      481912,
+      1795785393512519902,
+      1795785393512519902
+    ],
+    "lib/lean/CodeTables/Part3.olean.hash": [
+      16,
+      1795785393624108517,
+      1795785393624108517
+    ],
+    "lib/lean/CodeTables/Part3.trace": [
+      2641,
+      1795785393624720998,
+      1795785393624720998
+    ],
+    "lib/lean/CodeTables/Part30.ilean": [
+      16444,
+      1795785381260290552,
+      1795785381260290552
+    ],
+    "lib/lean/CodeTables/Part30.ilean.hash": [
+      16,
+      1795785381366761499,
+      1795785381366761499
+    ],
+    "lib/lean/CodeTables/Part30.olean": [
+      726984,
+      1795785381247479735,
+      1795785381247479735
+    ],
+    "lib/lean/CodeTables/Part30.olean.hash": [
+      16,
+      1795785381366661789,
+      1795785381366661789
+    ],
+    "lib/lean/CodeTables/Part30.trace": [
+      2648,
+      1795785381367288081,
+      1795785381367288081
+    ],
+    "lib/lean/CodeTables/Part31.ilean": [
+      156355,
+      1795785383743579128,
+      1795785383743579128
+    ],
+    "lib/lean/CodeTables/Part31.ilean.hash": [
+      16,
+      1795785383852941994,
+      1795785383852941994
+    ],
+    "lib/lean/CodeTables/Part31.olean": [
+      1765312,
+      1795785383639487568,
+      1795785383639487568
+    ],
+    "lib/lean/CodeTables/Part31.olean.hash": [
+      16,
+      1795785383852775364,
+      1795785383852775364
+    ],
+    "lib/lean/CodeTables/Part31.trace": [
+      2648,
+      1795785383854190568,
+      1795785383854190568
+    ],
+    "lib/lean/CodeTables/Part4.ilean": [
+      5601,
+      1795785392863041817,
+      1795785392863041817
+    ],
+    "lib/lean/CodeTables/Part4.ilean.hash": [
+      16,
+      1795785392963702768,
+      1795785392963702768
+    ],
+    "lib/lean/CodeTables/Part4.olean": [
+      351672,
+      1795785392856517753,
+      1795785392856517753
+    ],
+    "lib/lean/CodeTables/Part4.olean.hash": [
+      16,
+      1795785392963518104,
+      1795785392963518104
+    ],
+    "lib/lean/CodeTables/Part4.trace": [
+      2641,
+      1795785392964256629,
+      1795785392964256629
+    ],
+    "lib/lean/CodeTables/Part5.ilean": [
+      6818,
+      1795785392773110847,
+      1795785392773110847
+    ],
+    "lib/lean/CodeTables/Part5.ilean.hash": [
+      16,
+      1795785392875608813,
+      1795785392875608813
+    ],
+    "lib/lean/CodeTables/Part5.olean": [
+      410448,
+      1795785392767517462,
+      1795785392767517462
+    ],
+    "lib/lean/CodeTables/Part5.olean.hash": [
+      16,
+      1795785392875509643,
+      1795785392875509643
+    ],
+    "lib/lean/CodeTables/Part5.trace": [
+      2641,
+      1795785392876120684,
+      1795785392876120684
+    ],
+    "lib/lean/CodeTables/Part6.ilean": [
+      12449,
+      1795785393227214129,
+      1795785393227214129
+    ],
+    "lib/lean/CodeTables/Part6.ilean.hash": [
+      16,
+      1795785393329450835,
+      1795785393329450835
+    ],
+    "lib/lean/CodeTables/Part6.olean": [
+      555312,
+      1795785393217518936,
+      1795785393217518936
+    ],
+    "lib/lean/CodeTables/Part6.olean.hash": [
+      16,
+      1795785393329352315,
+      1795785393329352315
+    ],
+    "lib/lean/CodeTables/Part6.trace": [
+      2641,
+      1795785393329932326,
+      1795785393329932326
+    ],
+    "lib/lean/CodeTables/Part7.ilean": [
+      6818,
+      1795785390930062059,
+      1795785390930062059
+    ],
+    "lib/lean/CodeTables/Part7.ilean.hash": [
+      16,
+      1795785391036218956,
+      1795785391036218956
+    ],
+    "lib/lean/CodeTables/Part7.olean": [
+      411032,
+      1795785390925511429,
+      1795785390925511429
+    ],
+    "lib/lean/CodeTables/Part7.olean.hash": [
+      16,
+      1795785391036124356,
+      1795785391036124356
+    ],
+    "lib/lean/CodeTables/Part7.trace": [
+      2641,
+      1795785391036725507,
+      1795785391036725507
+    ],
+    "lib/lean/CodeTables/Part8.ilean": [
+      5605,
+      1795785390668935894,
+      1795785390668935894
+    ],
+    "lib/lean/CodeTables/Part8.ilean.hash": [
+      16,
+      1795785390768546772,
+      1795785390768546772
+    ],
+    "lib/lean/CodeTables/Part8.olean": [
+      361360,
+      1795785390665510578,
+      1795785390665510578
+    ],
+    "lib/lean/CodeTables/Part8.olean.hash": [
+      16,
+      1795785390768457912,
+      1795785390768457912
+    ],
+    "lib/lean/CodeTables/Part8.trace": [
+      2641,
+      1795785390768929793,
+      1795785390768929793
+    ],
+    "lib/lean/CodeTables/Part9.ilean": [
+      12449,
+      1795785391156007002,
+      1795785391156007002
+    ],
+    "lib/lean/CodeTables/Part9.ilean.hash": [
+      16,
+      1795785391254837838,
+      1795785391254837838
+    ],
+    "lib/lean/CodeTables/Part9.olean": [
+      549280,
+      1795785391146512153,
+      1795785391146512153
+    ],
+    "lib/lean/CodeTables/Part9.olean.hash": [
+      16,
+      1795785391254728737,
+      1795785391254728737
+    ],
+    "lib/lean/CodeTables/Part9.trace": [
+      2641,
+      1795785391255304589,
+      1795785391255304589
+    ],
+    "lib/lean/Composition.ilean": [
+      4940,
+      1795785361000139861,
+      1795785361000139861
+    ],
+    "lib/lean/Composition.ilean.hash": [
+      16,
+      1795785361101118123,
+      1795785361101118123
+    ],
+    "lib/lean/Composition.olean": [
+      145416,
+      1795785360996413443,
+      1795785360996413443
+    ],
+    "lib/lean/Composition.olean.hash": [
+      16,
+      1795785361101035793,
+      1795785361101035793
+    ],
+    "lib/lean/Composition.trace": [
+      2604,
+      1795785361101446174,
+      1795785361101446174
+    ],
+    "lib/lean/Data.ilean": [
+      5875,
+      1795785376246151713,
+      1795785376246151713
+    ],
+    "lib/lean/Data.ilean.hash": [
+      16,
+      1795785376377014101,
+      1795785376377014101
+    ],
+    "lib/lean/Data.olean": [
+      787208,
+      1795785376239463338,
+      1795785376239463338
+    ],
+    "lib/lean/Data.olean.hash": [
+      16,
+      1795785376376915591,
+      1795785376376915591
+    ],
+    "lib/lean/Data.trace": [
+      2432,
+      1795785376377487153,
+      1795785376377487153
+    ],
+    "lib/lean/Main.ilean": [
+      11441,
+      1795785404913122456,
+      1795785404913122456
+    ],
+    "lib/lean/Main.ilean.hash": [
+      16,
+      1795785405021734970,
+      1795785405021734970
+    ],
+    "lib/lean/Main.olean": [
+      85992,
+      1795785404908557234,
+      1795785404908557234
+    ],
+    "lib/lean/Main.olean.hash": [
+      16,
+      1795785405021654360,
+      1795785405021654360
+    ],
+    "lib/lean/Main.trace": [
+      2885,
+      1795785405022008911,
+      1795785405022008911
+    ],
+    "lib/lean/Schedule.ilean": [
+      138792,
+      1795785403544999310,
+      1795785403544999310
+    ],
+    "lib/lean/Schedule.ilean.hash": [
+      16,
+      1795785403673684812,
+      1795785403673684812
+    ],
+    "lib/lean/Schedule.olean": [
+      1649536,
+      1795785403516552673,
+      1795785403516552673
+    ],
+    "lib/lean/Schedule.olean.hash": [
+      16,
+      1795785403673460031,
+      1795785403673460031
+    ],
+    "lib/lean/Schedule.trace": [
+      6786,
+      1795785403674606164,
+      1795785403674606164
+    ],
+    "lib/lean/ShannonBounds/Defs.ilean": [
+      22295,
+      1795785353437289462,
+      1795785353437289462
+    ],
+    "lib/lean/ShannonBounds/Defs.ilean.hash": [
+      16,
+      1795785353536019987,
+      1795785353536019987
+    ],
+    "lib/lean/ShannonBounds/Defs.olean": [
+      544872,
+      1795785353427388674,
+      1795785353427388674
+    ],
+    "lib/lean/ShannonBounds/Defs.olean.hash": [
+      16,
+      1795785353535925797,
+      1795785353535925797
+    ],
+    "lib/lean/ShannonBounds/Defs.trace": [
+      3732,
+      1795785353536377928,
+      1795785353536377928
+    ],
+    "lib/lean/ShannonBounds/Flatten.ilean": [
+      10955,
+      1795785357515515378,
+      1795785357515515378
+    ],
+    "lib/lean/ShannonBounds/Flatten.ilean.hash": [
+      16,
+      1795785357616211619,
+      1795785357616211619
+    ],
+    "lib/lean/ShannonBounds/Flatten.olean": [
+      195384,
+      1795785357508402028,
+      1795785357508402028
+    ],
+    "lib/lean/ShannonBounds/Flatten.olean.hash": [
+      16,
+      1795785357616115369,
+      1795785357616115369
+    ],
+    "lib/lean/ShannonBounds/Flatten.trace": [
+      2719,
+      1795785357616555390,
+      1795785357616555390
+    ],
+    "lib/lean/ShannonBounds/Layered.ilean": [
+      60332,
+      1795785358123710775,
+      1795785358123710775
+    ],
+    "lib/lean/ShannonBounds/Layered.ilean.hash": [
+      16,
+      1795785358232896920,
+      1795785358232896920
+    ],
+    "lib/lean/ShannonBounds/Layered.olean": [
+      1061304,
+      1795785358093403942,
+      1795785358093403942
+    ],
+    "lib/lean/ShannonBounds/Layered.olean.hash": [
+      16,
+      1795785358232766939,
+      1795785358232766939
+    ],
+    "lib/lean/ShannonBounds/Layered.trace": [
+      2903,
+      1795785358233274021,
+      1795785358233274021
+    ],
+    "lib/lean/ShannonBounds/Lift.ilean": [
+      120024,
+      1795785356148045649,
+      1795785356148045649
+    ],
+    "lib/lean/ShannonBounds/Lift.ilean.hash": [
+      16,
+      1795785356233153435,
+      1795785356233153435
+    ],
+    "lib/lean/ShannonBounds/Lift.olean": [
+      1336704,
+      1795785356089397385,
+      1795785356089397385
+    ],
+    "lib/lean/ShannonBounds/Lift.olean.hash": [
+      16,
+      1795785356232946865,
+      1795785356232946865
+    ],
+    "lib/lean/ShannonBounds/Lift.trace": [
+      2975,
+      1795785356233631486,
+      1795785356233631486
+    ],
+    "lib/lean/Spec.ilean": [
+      6471,
+      1795785354814199458,
+      1795785354814199458
+    ],
+    "lib/lean/Spec.ilean.hash": [
+      16,
+      1795785354914283887,
+      1795785354914283887
+    ],
+    "lib/lean/Spec.olean": [
+      327832,
+      1795785354809393196,
+      1795785354809393196
+    ],
+    "lib/lean/Spec.olean.hash": [
+      16,
+      1795785354914181386,
+      1795785354914181386
+    ],
+    "lib/lean/Spec.trace": [
+      2654,
+      1795785354914663848,
+      1795785354914663848
+    ]
+  },
+  "packages_target": "/root/shannon_cycles/pub-20261127-HjTu8i/project/.lake/packages",
+  "certificate_sha256": "65e001760895c65acd338db6a326d38dbad82eeed0bb53064642a956a9adb178"
+}

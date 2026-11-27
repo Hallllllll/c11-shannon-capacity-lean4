@@ -1,0 +1,12 @@
+Thirteen-cycle certificate, dimension 522
+
+The 85-label construction refines Emirhan Inan's reclassification on Griffin
+Long's schedule for the thirteen-cycle. It uses the layered construction of
+Pjotr Buys, Sven Polak and Jeroen Zuiddam. The new certificate applies 146
+weighted exchanges to the resulting substitution tables.
+https://doi.org/10.5281/zenodo.24517880
+
+The following notice is reproduced from the eleven-cycle v1.0.0 source used
+for shared Lean infrastructure. Its certificate description, comparison and
+file paths refer to that eleven-cycle release.
+
