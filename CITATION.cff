@@ -5,6 +5,7 @@ type: software
 authors:
   - name: "C11 Shannon Capacity Lean 4 Project"
 version: "1.0.0"
+doi: "10.5281/zenodo.24587935"
 date-released: "2026-11-27"
 repository-code: https://github.com/Hallllllll/c11-shannon-capacity-lean4
 contact:

@@ -69,6 +69,6 @@ Each project module was separately replayed by `leanchecker`. Wall, user and sys
 
 ## Attribution and AI disclosure
 
-The generic Lean framework is ported from Pjotr Buys, Sven Polak and Jeroen Zuiddam. Matthew Protti supplied the R10 starting construction. Upstream attribution and license notices are retained. [NOTICE](NOTICE) · [Apache-2.0 license](LICENSE) · [Citation metadata](CITATION.cff)
+The generic Lean framework is ported from Pjotr Buys, Sven Polak and Jeroen Zuiddam. Matthew Protti supplied the R10 starting construction. Upstream attribution and license notices are retained. [NOTICE](NOTICE) · [Apache-2.0 license](LICENSE) · [Citation metadata](CITATION.cff) · [Zenodo DOI for v1.0.0](https://doi.org/10.5281/zenodo.24587935)
 
 GPT-6.2 Astra at ultra reasoning effort coordinated the run, found the internal-table augmentation and integrated the proof. GPT-6.2 Astra at high effort contributed the generic Lean proof components. GPT-6.2 Sol at low effort scouted the public baseline, implemented the two Python checkers and prepared the base data. DeepSeek V4.1 Flash 1017 at max effort ran the C++/OpenMP search, SAT experiments and scaling benchmarks. Gemini 4 Neon independently audited the proof and negative controls at high effort and edited the manuscript at medium effort. The coordinator reproduced the final build and all module replays.
